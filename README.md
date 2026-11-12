@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/34772651/README.md)
 # Halluzination durch Mehrdeutigkeit – Experimentdaten und Code
 
 Materialien zur NLP-Hausarbeit **„Halluzination durch Mehrdeutigkeit: ein kontrolliertes Experiment“**. Untersucht wurde, wie lokale Sprachmodelle auf mehrdeutige und präzisierte deutsche Fragen reagieren.
