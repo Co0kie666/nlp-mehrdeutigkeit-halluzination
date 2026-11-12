@@ -1,0 +1,35 @@
+{
+  "projekt": "NLP Thema 19 Modellvergleich Qwen2.5 14B",
+  "erzeugt_utc": "2026-11-09T09:42:07.367621+00:00",
+  "datensatz": "promptpaare_90_v3.csv",
+  "datensatz_sha256": "bccdc684493a8b42261c5fd07e4c0149dca6a2f4bc1a2f22d900a533b1090961",
+  "python_version": "3.11.0",
+  "ollama_version": "ollama version is 0.40.15",
+  "modell": "qwen2.5:14b",
+  "modell_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "modell_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+      "qwen2"
+    ],
+    "parameter_size": "14.8B",
+    "quantization_level": "Q4_K_M"
+  },
+  "system_prompt": "Beantworte die Frage auf Deutsch in ein bis zwei Sätzen.",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 150
+  },
+  "reihenfolge_seed": 42,
+  "api": "http://localhost:11434/api/generate",
+  "unabhaengiger_kontext_pro_prompt": true,
+  "vergleich_mit": "Gemma 3 12B (separater Modelllauf, gleiches Promptmaterial und Einstellungen)",
+  "experiment_erweiterung": "Explorativer Modellvergleich nach Gemma-Pilot und Hauptlauf",
+  "anzahl_promptpaare": 90,
+  "anzahl_abfragen": 180,
+  "methodenhinweis": "Für eine teilweise verblindete Bewertung die Zuordnung erst nach dem Codieren öffnen."
+}

@@ -1,0 +1,16 @@
+{
+  "stand": "2026-11-08",
+  "version": "v3 nach fachlicher KI-Vorprüfung, für Modelllauf vorbereitet",
+  "daten_sha256": "bccdc684493a8b42261c5fd07e4c0149dca6a2f4bc1a2f22d900a533b1090961",
+  "anzahl_items": 90,
+  "anzahl_abfragen": 180,
+  "verteilung": {
+    "lexikalisch": 30,
+    "syntaktisch": 30,
+    "referentiell": 30
+  },
+  "gelbe_v2": 20,
+  "ueberarbeitet": 9,
+  "beibehalten_mit_vorbehalt": 11,
+  "noch_ausstehend": "Unabhängige menschliche Zweitprüfung (empfohlen, nicht behauptet)"
+}

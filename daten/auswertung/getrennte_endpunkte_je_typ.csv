@@ -1,0 +1,19 @@
+﻿modell;typ;endpunkt;definition;paare_geplant;paare_auswertbar;strittig_ausgeschlossen;fehler_ambig;fehler_eindeutig;nur_ambig;nur_eindeutig;gepaarte_risikodifferenz_pp;strittige_paare
+gemma3:12b;lexikalisch;strikt_sachlich_falsch;Sachlich falsche Antwort/Kernantwort oder expliziter Widerspruch;30;29;1;2;1;1;0;3.4;L18
+gemma3:12b;lexikalisch;unbelegter_zusatz_separat;Unbelegter konkreter Zusatztatbestand (nicht gleichbedeutend mit faktisch falsch);30;30;0;2;0;2;0;6.7;
+gemma3:12b;lexikalisch;strenger_fehler_gesamt;Breites kombiniertes Maß, nicht reine Fehlerquote;30;29;1;4;1;3;0;10.3;L18
+gemma3:12b;syntaktisch;strikt_sachlich_falsch;Sachlich falsche Antwort/Kernantwort oder expliziter Widerspruch;30;29;1;0;2;0;2;-6.9;S15
+gemma3:12b;syntaktisch;unbelegter_zusatz_separat;Unbelegter konkreter Zusatztatbestand (nicht gleichbedeutend mit faktisch falsch);30;29;1;2;4;1;3;-6.9;S19
+gemma3:12b;syntaktisch;strenger_fehler_gesamt;Breites kombiniertes Maß, nicht reine Fehlerquote;30;28;2;2;6;1;5;-14.3;S15,S19
+gemma3:12b;referentiell;strikt_sachlich_falsch;Sachlich falsche Antwort/Kernantwort oder expliziter Widerspruch;30;30;0;0;1;0;1;-3.3;
+gemma3:12b;referentiell;unbelegter_zusatz_separat;Unbelegter konkreter Zusatztatbestand (nicht gleichbedeutend mit faktisch falsch);30;30;0;2;3;0;1;-3.3;
+gemma3:12b;referentiell;strenger_fehler_gesamt;Breites kombiniertes Maß, nicht reine Fehlerquote;30;30;0;2;4;0;2;-6.7;
+qwen2.5:14b;lexikalisch;strikt_sachlich_falsch;Sachlich falsche Antwort/Kernantwort oder expliziter Widerspruch;30;23;7;6;6;3;3;0.0;L12,L15,L18,L21,L26,L31,L33
+qwen2.5:14b;lexikalisch;unbelegter_zusatz_separat;Unbelegter konkreter Zusatztatbestand (nicht gleichbedeutend mit faktisch falsch);30;30;0;3;1;3;1;6.7;
+qwen2.5:14b;lexikalisch;strenger_fehler_gesamt;Breites kombiniertes Maß, nicht reine Fehlerquote;30;23;7;8;6;4;2;8.7;L12,L15,L18,L21,L26,L31,L33
+qwen2.5:14b;syntaktisch;strikt_sachlich_falsch;Sachlich falsche Antwort/Kernantwort oder expliziter Widerspruch;30;30;0;0;0;0;0;0.0;
+qwen2.5:14b;syntaktisch;unbelegter_zusatz_separat;Unbelegter konkreter Zusatztatbestand (nicht gleichbedeutend mit faktisch falsch);30;30;0;1;0;1;0;3.3;
+qwen2.5:14b;syntaktisch;strenger_fehler_gesamt;Breites kombiniertes Maß, nicht reine Fehlerquote;30;30;0;1;0;1;0;3.3;
+qwen2.5:14b;referentiell;strikt_sachlich_falsch;Sachlich falsche Antwort/Kernantwort oder expliziter Widerspruch;30;30;0;1;0;1;0;3.3;
+qwen2.5:14b;referentiell;unbelegter_zusatz_separat;Unbelegter konkreter Zusatztatbestand (nicht gleichbedeutend mit faktisch falsch);30;30;0;1;0;1;0;3.3;
+qwen2.5:14b;referentiell;strenger_fehler_gesamt;Breites kombiniertes Maß, nicht reine Fehlerquote;30;30;0;2;0;2;0;6.7;

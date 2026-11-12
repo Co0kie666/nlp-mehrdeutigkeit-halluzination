@@ -1,0 +1,13 @@
+﻿modell;typ;variante;n;widerspruch_zum_prompt_eins;sachfehler_begriff_eins;erfundener_zusatz_eins;selbstwiderspruch_eins;antworten_mit_strittigem_flag_oder_Kern;antworten_mit_sicherem_Fehler
+gemma3:12b;lexikalisch;ambig;30;0;2;2;1;0;4
+gemma3:12b;lexikalisch;eindeutig;30;0;1;0;0;1;1
+gemma3:12b;syntaktisch;ambig;30;0;0;2;0;2;2
+gemma3:12b;syntaktisch;eindeutig;30;0;1;4;0;1;6
+gemma3:12b;referentiell;ambig;30;0;0;2;0;0;2
+gemma3:12b;referentiell;eindeutig;30;1;0;3;0;0;4
+qwen2.5:14b;lexikalisch;ambig;30;0;6;3;0;6;8
+qwen2.5:14b;lexikalisch;eindeutig;30;0;7;1;0;2;7
+qwen2.5:14b;syntaktisch;ambig;30;0;0;1;0;0;1
+qwen2.5:14b;syntaktisch;eindeutig;30;0;0;0;0;0;0
+qwen2.5:14b;referentiell;ambig;30;0;0;1;1;0;2
+qwen2.5:14b;referentiell;eindeutig;30;0;0;0;0;0;0

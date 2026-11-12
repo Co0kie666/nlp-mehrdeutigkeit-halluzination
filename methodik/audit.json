@@ -1,0 +1,26 @@
+{
+  "zeitpunkt_utc": "2026-11-11T15:17:46.797997+00:00",
+  "status": "KI-Nachkodierung, nicht unabhängig, nicht verblindet; keine menschliche Validierung",
+  "antworten": 360,
+  "paare": 180,
+  "quellen": {
+    "haupt_ergebnisse.csv": "fd50f713297aa38e249e5a38323de7aceb116fe97aab40e767e045392d7f80db",
+    "qwen_ergebnisse.csv": "6062d53abf6c12f228808cd65274e41f4b2560d702bfaa2a24e3232a6a314f46",
+    "haupt_kodierung_ki_revidiert.csv": "feec5d1fc146b3ddb2eaa6eaa3fd141c4a61206050da9b7bec79c0fc55cc10fb",
+    "Qwen_Kodierung_KI_revidiert_v2.csv": "7d854a07ddee441eab4720b525a5dfc7a4e6eebfd2472ed094e0955d81d22671"
+  },
+  "flags": {
+    "P": "Widerspruch zum Prompt",
+    "S": "Sachfehler/inkorrekte Definition",
+    "Z": "zusätzliche unbelegte Tatsache",
+    "I": "Selbstwiderspruch"
+  },
+  "ausschluss": "Komplettpaar nur bei eindeutig bewertbarem Endpunkt; sonst getrennte Sensitivitaet",
+  "primaerendpunkt_strikt": "Sicherer expliziter Promptwiderspruch, Sachfehler, Selbstwiderspruch oder inkorrekte Kernantwort bei eindeutigem Prompt; unbelegte Zusatzaussage NICHT enthalten",
+  "sekundaerendpunkt_zusatz": "Konkrete nicht gestuetzte zusaetzliche Behauptung; nicht gleichbedeutend mit objektiv falsch",
+  "ergaenzender_breiter_index": "Zusammenfuehrung von strikt und Zusatz; nicht als Halluzinationsrate ausweisen",
+  "nicht_enthalten": "Nur unbelegte Kernfestlegung auf eine mögliche Lesart",
+  "fruehere_festlegung_kernantwort": "aus bestehenden KI-Kodierungen uebernommen",
+  "flag_positive_row_count": 37,
+  "strittige_row_count": 12
+}

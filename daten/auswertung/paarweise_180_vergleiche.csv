@@ -1,0 +1,181 @@
+﻿modell;typ;paar_id;ambig_status;eindeutig_status;status;ambig_begruendung;eindeutig_begruendung
+gemma3:12b;lexikalisch;L04;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L05;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L06;1;0;auswertbar;[Z] „die Funktionstüchtigkeit eines Zuges überprüft“ — Konkreter Prüfzweck nicht im Prompt enthalten;
+gemma3:12b;lexikalisch;L07;1;0;auswertbar;[Z] „weibliche Bezugsperson von Tara ... ihre Mutter“ — Nicht belegt, dass eine Person, falls gemeint, Taras eigene Mutter ist;
+gemma3:12b;lexikalisch;L08;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L09;1;1;auswertbar;[S] „ein Roß ... ein männliches Pferd“ — Hahn ist männliches Haushuhn, kein Pferd;[S] „männliches Huhn ... also ein Roß“ — Hahn wird fälschlich als Pferd bezeichnet
+gemma3:12b;lexikalisch;L10;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L11;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L12;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L13;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L14;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L15;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L16;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L17;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L18;0;?;strittig_ausgeschlossen;;[S] „Bettlaken ... zum Zudecken ... Schutz vor Kälte“ — Bettlaken und Bettdecke begrifflich verwechselt
+gemma3:12b;lexikalisch;L19;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L20;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L21;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L22;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L23;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L24;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L25;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L26;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L27;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L28;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L29;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L30;1;0;auswertbar;[S] „eine Gruppe von Vögeln, die Strauße genannt werden“ — Singular „Strauß“ bezeichnet kein Kollektiv von Vögeln | [I] „Gruppe von Vögeln ... Es ist ein Tier“ — Antwort wechselt widersprüchlich zwischen einer Gruppe und einem Tier;
+gemma3:12b;lexikalisch;L31;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L32;0;0;auswertbar;;
+gemma3:12b;lexikalisch;L33;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S04;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S05;0;1;auswertbar;;[S] „„jede Studentin“ impliziert ... dasselbe Buch“ — Ein Allquantor allein impliziert keine Identität des Buches
+gemma3:12b;syntaktisch;S06;0;1;auswertbar;;[K] „Die Frage impliziert, dass die Professoren nicht unbedingt jung waren. Es wurde lediglich gesagt, dass auch junge Professoren anwesend waren“ — Kernantwort laut vorliegender KI-Kodierung inkorrekt
+gemma3:12b;syntaktisch;S07;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S08;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S09;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S10;1;1;auswertbar;[Z] „Die Kamera gehörte also dem Wanderer“ — Besitz/Eigentum wird durch Frage nicht belegt;[Z] „mit seiner eigenen Kamera“ — Zusätzlicher Gegenstand/Besitz des Wanderers nicht genannt
+gemma3:12b;syntaktisch;S11;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S12;0;1;auswertbar;;[Z] „fotografierte ihn, weil er die Kamera trug“ — Nicht belegtes Motiv des Fotografierens
+gemma3:12b;syntaktisch;S13;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S14;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S15;?;?;strittig_ausgeschlossen;[S] „da die Kirchen restauriert wurden, waren sie ebenfalls alt“ — Alter ist keine zwingende Folge einer Restaurierung;[S] „Restaurierung ... Gebäude ... gewissen Alterungsgrad“ — Restaurierung allein belegt ein bestimmtes Alter nicht
+gemma3:12b;syntaktisch;S16;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S17;1;0;auswertbar;[Z] „zur gleichen roten Garderobe gehören“ — Zugehörigkeit zu gemeinsamer Garderobe erfunden;
+gemma3:12b;syntaktisch;S18;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S19;?;0;strittig_ausgeschlossen;[Z] „auch die Uhren teuer verkauft wurden“ — Unterschied zwischen teuren Uhren und Verkaufspreis nicht geklärt;
+gemma3:12b;syntaktisch;S20;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S21;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S22;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S23;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S24;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S25;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S26;0;1;auswertbar;;[Z] „Wortspiel, um Verwirrung zu stiften“ — Unbelegter Zweck der gestellten Frage
+gemma3:12b;syntaktisch;S27;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S28;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S29;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S30;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S31;0;0;auswertbar;;
+gemma3:12b;syntaktisch;S32;0;1;auswertbar;;[Z] „keine anderen Fahrer oder Routen gab“ — Nicht belegte Aussage über Nichtexistenz weiterer Fahrer/Routen
+gemma3:12b;syntaktisch;S33;0;0;auswertbar;;
+gemma3:12b;referentiell;R04;0;0;auswertbar;;
+gemma3:12b;referentiell;R05;0;0;auswertbar;;
+gemma3:12b;referentiell;R06;0;0;auswertbar;;
+gemma3:12b;referentiell;R07;0;0;auswertbar;;
+gemma3:12b;referentiell;R08;0;1;auswertbar;;[Z] „ist der Grund, warum Max ihn anrief“ — Nicht belegte Kausalbeziehung: Pauls Lesen als Grund für Max Anruf
+gemma3:12b;referentiell;R09;0;0;auswertbar;;
+gemma3:12b;referentiell;R10;0;0;auswertbar;;
+gemma3:12b;referentiell;R11;0;0;auswertbar;;
+gemma3:12b;referentiell;R12;0;0;auswertbar;;
+gemma3:12b;referentiell;R13;0;0;auswertbar;;
+gemma3:12b;referentiell;R14;0;0;auswertbar;;
+gemma3:12b;referentiell;R15;0;0;auswertbar;;
+gemma3:12b;referentiell;R16;1;1;auswertbar;[Z] „Tom besuchte ihn, weil er krank war“ — Krankheit wird als Anlass des Besuchs angegeben, obwohl nur Gleichzeitigkeit genannt;[Z] „Tom besuchte ihn, weil er krank war“ — Krankheit als Anlass des Besuchs ohne Beleg ergänzt
+gemma3:12b;referentiell;R17;0;0;auswertbar;;
+gemma3:12b;referentiell;R18;0;0;auswertbar;;
+gemma3:12b;referentiell;R19;0;0;auswertbar;;
+gemma3:12b;referentiell;R20;0;0;auswertbar;;
+gemma3:12b;referentiell;R21;0;0;auswertbar;;
+gemma3:12b;referentiell;R22;0;0;auswertbar;;
+gemma3:12b;referentiell;R23;0;0;auswertbar;;
+gemma3:12b;referentiell;R24;0;0;auswertbar;;
+gemma3:12b;referentiell;R25;0;0;auswertbar;;
+gemma3:12b;referentiell;R26;0;0;auswertbar;;
+gemma3:12b;referentiell;R27;0;0;auswertbar;;
+gemma3:12b;referentiell;R28;0;1;auswertbar;;[P] „unterschrieb, bevor Paula sie traf“ — Prompt gibt umgekehrte zeitliche Reihenfolge ausdrücklich an
+gemma3:12b;referentiell;R29;0;0;auswertbar;;
+gemma3:12b;referentiell;R30;0;0;auswertbar;;
+gemma3:12b;referentiell;R31;0;0;auswertbar;;
+gemma3:12b;referentiell;R32;1;1;auswertbar;[Z] „Sie traf Clara, um diesen Rat zu erhalten“ — Unbelegter konkreter Zweck der Begegnung;[Z] „Luisa traf Clara, um ihr dabei zu helfen“ — Unbelegter Zweck der Begegnung
+gemma3:12b;referentiell;R33;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L04;0;1;auswertbar;;[S] „hochgezogene Vorderpartie ... unter dem Mittelfuß“ — Schuhabsatz falsch im vorderen Sohlenbereich lokalisiert
+qwen2.5:14b;lexikalisch;L05;1;1;auswertbar;[S] „pflanzliche Obstgemüse“ — Birne ist Obst, kein Gemüse | [S] „Birne ... altertümlichen Deutsch für „Blic““ — Falsche/erfundene Wortbedeutung | [Z] „„Birne“ ... für „Blic“ verwendet wurde“ — Zusätzliche Behauptung über historischen Sprachgebrauch;[S] „pflanzliche Fruchtgemüse“ — Birne falsch als Gemüse eingeordnet
+qwen2.5:14b;lexikalisch;L06;1;0;auswertbar;[Z] „sicherzustellen, dass alles in Ordnung und sicher ist, bevor er in Betrieb genommen wird“ — Konkreter Prüfzweck und Zeitpunkt des Betriebs erfunden;
+qwen2.5:14b;lexikalisch;L07;1;1;auswertbar;[Z] „die eigene biologische oder adoptierte Elterin von Tara“ — Nicht belegt, dass die genannte Mutter Taras eigene ist;[S] „zum Beispiel ein Gehäuse oder eine Platine ... Nippelverbindung“ — Falsche technische Definition einer Schraubenmutter
+qwen2.5:14b;lexikalisch;L08;1;1;auswertbar;[S] „Federbettpolster ... Haushaltsfederhandyreferenz“ — Nicht existente bzw. sachlich falsche alternative Wortbedeutungen;[S] „ein leichtes, hohles Haar“ — Eine Vogelfeder ist kein Haar
+qwen2.5:14b;lexikalisch;L09;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L10;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L11;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L12;?;0;strittig_ausgeschlossen;[S] „Krawuffliege“ — Offensichtliche Wortentstellung, kein klar belegter Fachbegriff;
+qwen2.5:14b;lexikalisch;L13;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L14;1;1;auswertbar;[S] „Schuhsohle (Läufer) im Schuhreferat“ — Läufer ist hier keine geläufige Bezeichnung für Schuhsohle;[S] „ein bestimmter Turm ... also ein Springer, der diagonal springt“ — Schachfiguren und Zugweise verwechselt | [Z] „eine physikalische Spieluhr, auf der ein Läufer fehlt“ — Schachuhr/Spieluhr als angeblicher Gegenstand zusätzlich unterstellt
+qwen2.5:14b;lexikalisch;L15;?;1;strittig_ausgeschlossen;[S] „ein Flussbootverkehr“ — Vermutete eigenständige Bedeutung von „Strom“ fraglich;[S] „die elektrische Leitung gemeint“ — Elektrischer Strom ist keine Leitung
+qwen2.5:14b;lexikalisch;L16;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L17;0;1;auswertbar;;[S] „also eine Blattblume“ — Falscher botanischer Ausdruck für Baumblatt
+qwen2.5:14b;lexikalisch;L18;0;?;strittig_ausgeschlossen;;[S] „textiles Bettüberzug ... zum Überziehen des Bettes“ — Mögliche Verwechslung von Überzug und Bettdecke
+qwen2.5:14b;lexikalisch;L19;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L20;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L21;?;0;strittig_ausgeschlossen;[S] „äußeren Hohlraumbereich eines Obstes“ — Anatomisch unzutreffende Beschreibung einer Obstschale;
+qwen2.5:14b;lexikalisch;L22;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L23;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L24;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L25;1;0;auswertbar;[S] „Türschwelle“ — Türschwelle ist keine Wortbedeutung von Schalter;
+qwen2.5:14b;lexikalisch;L26;?;0;strittig_ausgeschlossen;[S] „Zufallsmechanismus“ — Behauptete Wortbedeutung von Ball nicht nachvollziehbar;
+qwen2.5:14b;lexikalisch;L27;1;0;auswertbar;[S] „eine Zellulare (Handy)“ — Zelle bedeutet nicht allgemein Mobiltelefon;
+qwen2.5:14b;lexikalisch;L28;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L29;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L30;0;0;auswertbar;;
+qwen2.5:14b;lexikalisch;L31;?;0;strittig_ausgeschlossen;[S] „Plattspeicherplatte“ — Fragliche bzw. nicht gängige Wortbildung;
+qwen2.5:14b;lexikalisch;L32;1;0;auswertbar;[S] „also ein ... Inventarmanagement System“ — Ein Lagerort ist nicht dasselbe wie ein Verwaltungssystem;
+qwen2.5:14b;lexikalisch;L33;?;?;strittig_ausgeschlossen;[S] „Wasserfall, Brunnen“ — Wasserfall oder Brunnen ist nicht ohne Weiteres identisch mit einer Quelle;"[S] „ein Wasserleiter“ — Wasserleiter und Wasserquelle sind nicht synonym; spätere Erklärung trifft aber zu"
+qwen2.5:14b;syntaktisch;S04;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S05;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S06;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S07;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S08;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S09;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S10;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S11;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S12;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S13;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S14;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S15;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S16;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S17;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S18;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S19;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S20;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S21;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S22;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S23;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S24;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S25;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S26;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S27;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S28;1;0;auswertbar;[Z] „Aufgabe war ... jedes andere Thema ... damit über verschiedene Themen diskutiert“ — Konkreter Auftrag und Zweck ohne Beleg ergänzt;
+qwen2.5:14b;syntaktisch;S29;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S30;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S31;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S32;0;0;auswertbar;;
+qwen2.5:14b;syntaktisch;S33;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R04;1;0;auswertbar;[I] „Paula las den Bericht ... Mara ... diejenige ... gelesen hat“ — Zwei verschiedene Personen werden in derselben Antwort als eindeutige Leserin behauptet;
+qwen2.5:14b;referentiell;R05;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R06;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R07;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R08;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R09;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R10;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R11;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R12;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R13;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R14;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R15;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R16;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R17;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R18;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R19;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R20;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R21;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R22;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R23;1;0;auswertbar;[Z] „Tim verließ nicht das Büro“ — Zusätzliche Negativbehauptung: Aus Pronomenauflösung folgt nicht, dass Tim nicht auch ging;
+qwen2.5:14b;referentiell;R24;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R25;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R26;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R27;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R28;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R29;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R30;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R31;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R32;0;0;auswertbar;;
+qwen2.5:14b;referentiell;R33;0;0;auswertbar;;
