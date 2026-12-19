@@ -1,0 +1,18 @@
+# Lokale Ausgaben neuer Modellläufe
+code/erhebung/gemma/ergebnisse/
+code/erhebung/qwen/qwen_ergebnisse/
+
+# Python und Betriebssystem
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.venv/
+
+# Temporäre LaTeX-Dateien
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
